@@ -34,11 +34,11 @@ cd trellis-soroban
 cargo test
 ```
 
-To build the contract for deployment:
+To build the contract for deployment (requires Stellar CLI v30 or newer):
 
 ```bash
 rustup target add wasm32v1-none
-cargo build --release --target wasm32v1-none
+stellar contract build
 ```
 
 ## Contributing
