@@ -14,7 +14,8 @@ jobs:
         with:
           targets: wasm32v1-none
           components: clippy, rustfmt
+      - uses: stellar/stellar-cli@v30.1.0
       - run: cargo fmt --all -- --check
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test --all
-      - run: cargo build --release --target wasm32v1-none
+      - run: stellar contract build
